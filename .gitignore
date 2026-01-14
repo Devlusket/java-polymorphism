@@ -1,0 +1,9 @@
+# Java
+*.class
+bin/
+
+# VS Code
+.vscode/*.log
+
+# OS
+.DS_Store
